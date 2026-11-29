@@ -9,10 +9,6 @@
   host,
   ...
 }: {
-  imports = [
-    inputs.hyprland.nixosModules.default
-  ];
-
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
   services.fprintd.enable = true;
@@ -49,8 +45,8 @@
 
   android-studio.enable = true;
 
-  environment.systemPackages = with pkgs; [
-    davinci-resolve
+  environment.systemPackages = [
+    pkgs-stable.davinci-resolve
   ];
 
   home-manager.users.${vars.user} = {
