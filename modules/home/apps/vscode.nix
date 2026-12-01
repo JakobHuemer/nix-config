@@ -12,7 +12,7 @@
     cfg = config.custom.vscode;
   in
     lib.mkIf cfg.enable {
-      programs.vscode = {
+      programs.vscodium = {
         enable = true;
 
         profiles.default = {
@@ -81,7 +81,6 @@
             vscode-extensions.k--kato.intellij-idea-keybindings
             vscode-extensions.christian-kohler.path-intellisense
             vscode-extensions.esbenp.prettier-vscode
-            vscode-extensions.vue.vscode-typescript-vue-plugin
             vscode-extensions.vue.volar
             vscode-extensions.asciidoctor.asciidoctor-vscode
             vscode-extensions.ziglang.vscode-zig
