@@ -1,6 +1,7 @@
 {
   pkgs,
   pkgs-stable,
+  host,
   lib,
   config,
   vars,
@@ -80,7 +81,8 @@
         bgNyanCatSpaceKidDrawn = ../../../assets/img/bg/nyancat-space-kid-drawn.jpg;
         bgNyanCatSpace = ../../../assets/img/bg/nyancat-space-drawn.jpg;
       in {
-        enable = true;
+        # frame1301 uses timewall instead
+        enable = host.hostName != "frame1301";
 
         settings = let
           base = {

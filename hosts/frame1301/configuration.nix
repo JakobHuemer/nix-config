@@ -52,6 +52,19 @@
   home-manager.users.${vars.user} = {
     # opencode.enable = lib.mkForce false;
 
+    services.timewall = {
+      enable = true;
+      wallpaperPath = pkgs.requireFile {
+        name = "Idyll_6k.heic";
+        sha256 = "sha256-a+uHNhK0GT+AXZeGlv2zJfqBJZRCjXSLNHZSBxMZ8NY=";
+        message = "add file with `nix store add --mode flat /path/to/file.heic`";
+      };
+      config = {
+        geoclue.timeout = 10000;
+        setter.command = ["${pkgs.swaybg}/bin/swaybg" "-i" "%f" "-m" "fill"];
+      };
+    };
+
     git.gpgKey = "DBFA8DCA389649DB6BEE8A009B4F31A8AFE90BEB";
 
     home.stateVersion = "26.11";

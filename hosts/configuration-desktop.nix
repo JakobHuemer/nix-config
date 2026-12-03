@@ -356,7 +356,5 @@
     opencode.enable = true;
 
     nemo.enable = true;
-
-    services.papertimed.enable = true;
   };
 }

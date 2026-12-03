@@ -45,6 +45,7 @@
   sops.defaultSopsFormat = "yaml";
   sops.age.keyFile = "/home/${vars.user}/.config/sops/age/keys.txt";
 
+  services.geoclue2.enable = true;
   services.geoclue2.appConfig.timewall = {
     isAllowed = true;
     isSystem = false;
