@@ -1,10 +1,9 @@
 -- Monitors
 local terminal = "ghostty"
 local fileManager = "nemo"
-local menu = "tofi-dru"
 local menu_2nd = "dmenu-wl_run -i --monitor \"$(hyprctl monitors -j | jq -r '.[] "
     .. "| select(.focused == true) | .name')\""
-local menu = "tofi-run --output \"$(hyprctl monitors -j | jq -r '.[] "
+local menu = "tofi-drun --drun-launch=true --output \"$(hyprctl monitors -j | jq -r '.[] "
     .. "| select(.focused == true) | .name')\""
 
 local MAINMOD = "SUPER"
