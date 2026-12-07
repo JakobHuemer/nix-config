@@ -1,7 +1,10 @@
 -- Monitors
 local terminal = "ghostty"
 local fileManager = "nemo"
-local menu = "dmenu-wl_run -i --monitor \"$(hyprctl monitors -j | jq -r '.[] "
+local menu = "tofi-dru"
+local menu_2nd = "dmenu-wl_run -i --monitor \"$(hyprctl monitors -j | jq -r '.[] "
+    .. "| select(.focused == true) | .name')\""
+local menu = "tofi-run --output \"$(hyprctl monitors -j | jq -r '.[] "
     .. "| select(.focused == true) | .name')\""
 
 local MAINMOD = "SUPER"
@@ -145,6 +148,7 @@ hl.bind(MAINMOD .. " + M", hl.dsp.exit())
 hl.bind(MAINMOD .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(MAINMOD .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(MAINMOD .. " + D", hl.dsp.exec_cmd(menu))
+hl.bind(MAINMOD .. " + SHIFT + D", hl.dsp.exec_cmd(menu_2nd))
 hl.bind(MAINMOD .. " + U", hl.dsp.layout("togglesplit"))
 hl.bind(MAINMOD .. " + I", hl.dsp.exec_cmd("loginctl lock-session"))
 hl.bind(MAINMOD .. " + A", hl.dsp.exec_cmd("pidof pavucontrol && pkill pavucontrol || pavucontrol"))

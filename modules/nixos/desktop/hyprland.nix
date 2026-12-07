@@ -61,6 +61,8 @@
         playerctl
       ];
 
+      tofi.enable = true;
+
       services.hyprpolkitagent = {
         enable = true;
       };

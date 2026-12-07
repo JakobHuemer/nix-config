@@ -303,7 +303,6 @@
     mako.enable = true;
     waybar.enable = true;
 
-    tofi.enable = true;
     programs.ghostty.enable = true;
     tmux.enable = true;
 
