@@ -83,6 +83,7 @@ hl.config({
         repeat_delay = 230,
 
         follow_mouse = 1,
+        float_switch_override_focus = 2,
 
         sensitivity = -0.97,
 
