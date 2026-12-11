@@ -20,7 +20,7 @@
 
   # important
 
-  boot.kernelPackages = lib.mkDefault pkgs.linuxPackages_zen;
+  boot.kernelPackages = lib.mkDefault pkgs.linuxKernel.packages.linux_zen;
   boot.supportedFilesystems = ["nfs"];
 
   time.timeZone = "Europe/Vienna";
@@ -32,12 +32,12 @@
 
   specialisation =
     lib.mkIf (!(
-      config.hardware.asahi.enable or  
-      config.boot.kernelPackages != pkgs.linuxPackages_latest or
-      false
+      (config.hardware.asahi.enable or false)
+      || config.boot.kernelPackages.kernel.version
+      == pkgs.linuxKernel.packageAliases.linux_latest.kernel.version
     )) {
       kernel-latest.configuration = {
-        boot.kernelPackages = pkgs.linuxPackages_latest;
+        boot.kernelPackages = lib.mkForce pkgs.linuxKernel.packageAliases.linux_latest;
       };
     };
 

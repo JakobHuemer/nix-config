@@ -10,18 +10,20 @@
 }: let
   doSuspend = config.boot.resumeDevice != null;
 in {
-  powerManagement = {
-    enable = true;
-
-    powerDownCommands = ''
-      ${pkgs.systemd}/bin/systemctl stop bluetooth.service
-      ${pkgs.kmod}/bin/modprobe -r btintel_pcie btintel || true
-    '';
-    resumeCommands = ''
-      ${pkgs.kmod}/bin/modprobe btintel_pcie || true
-      ${pkgs.systemd}/bin/systemctl start bluetooth.service
-    '';
-  };
+  powerManagement =
+    {
+      enable = true;
+    }
+    // lib.mkIf (config.boot.kernelPackages == pkgs.linuxKernel.packages.linux_testing) {
+      powerDownCommands = ''
+        ${pkgs.systemd}/bin/systemctl stop bluetooth.service
+        ${pkgs.kmod}/bin/modprobe -r btintel_pcie btintel || true
+      '';
+      resumeCommands = ''
+        ${pkgs.kmod}/bin/modprobe btintel_pcie || true
+        ${pkgs.systemd}/bin/systemctl start bluetooth.service
+      '';
+    };
 
   boot.zswap = {
     enable = true;
