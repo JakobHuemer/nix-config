@@ -46,7 +46,8 @@
           enable = true;
         };
 
-        exponential-volume.enable = true;
+        # i think youtube fixed it finally
+        # exponential-volume.enable = true;
 
         in-app-menu.enable = false;
 

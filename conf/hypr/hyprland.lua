@@ -68,7 +68,7 @@ elseif _G.host == "frame1301" then
         position = "0x0",
         scale = 1.5,
         supports_hdr = -1,
-        vrr = 1,
+        vrr = 0,
     })
 end
 

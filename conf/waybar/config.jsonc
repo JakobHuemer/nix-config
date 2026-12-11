@@ -322,6 +322,7 @@
   },
 
   "battery": {
+    "interval": 2,
     "states": {
       "good": 95,
       "warning": 30,
@@ -329,9 +330,9 @@
     },
     "format": "{icon} ",
     "format-full": "{icon} ",
-    "format-plugged": " {capacity}% <span font='Font Awesome 5 Free'>\uf0e7</span> ",
-    "format-alt": "{icon} {capacity}%",
-    "tooltip-format": "{capacity}%, about {time} left",
+    "format-plugged": " {capacity}%  {power:.1f}W <span font='Font Awesome 5 Free'>\uf0e7</span> ",
+    "format-alt": "{icon} {capacity}% {power:.1f}W",
+    "tooltip-format": "{capacity}%, {power:.1f}W, about {time} left",
     "format-icons": ["", "", "", ""]
   },
    "backlight/slider": {

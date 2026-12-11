@@ -31,6 +31,11 @@
   boot = {
     kernelParams = [
       "resume_offset=28668091"
+
+      "xe.enable_psr=0"
+
+      # "xe.enable_psr=1"
+      # "xe.enable_psr2_sel_fetch=0"
     ];
 
     resumeDevice = "/dev/disk/by-uuid/df894974-92ce-4bcf-97be-2cc41fdfceed";
