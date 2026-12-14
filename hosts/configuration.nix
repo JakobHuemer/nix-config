@@ -190,6 +190,7 @@
       with pkgs; [
         # keep-sorted start
         (flameshot.override {enableWlrSupport = true;})
+        grim # flameshot dependency
         (lib.hiPrio kubectl)
         age
         bitwarden-cli
