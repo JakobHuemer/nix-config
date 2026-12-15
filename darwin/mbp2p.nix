@@ -64,6 +64,10 @@
       "pakerwreah/calendr"
     ];
 
+    brews = [
+      "forgejo-runner"
+    ];
+
     casks = [
       # Calendar & productivity
       "calendr"
@@ -71,6 +75,7 @@
       "obsidian"
       "yaak"
       "veracrypt"
+
 
       # Communication
       "discord@canary"
