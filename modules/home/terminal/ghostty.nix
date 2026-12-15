@@ -9,6 +9,7 @@
     # home.file.".config/ghostty/config".source = ../../../conf/ghostty/config;
 
     programs.ghostty = {
+      package = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin null;
       enableZshIntegration = true;
 
       settings = {

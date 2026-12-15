@@ -177,14 +177,14 @@
             print
           fi
 
-          if [[ -r "${config.zsh.consul_http_token_path}" ]]; then
+          if [[ -r "${toString config.zsh.consul_http_token_path}" ]]; then
             export \
-              CONSUL_HTTP_TOKEN="$(cat ${config.zsh.consul_http_token_path})"
+              CONSUL_HTTP_TOKEN="$(cat ${toString config.zsh.consul_http_token_path})"
           fi
 
-          if [[ -r "${config.zsh.nomad_token_path}" ]]; then
+          if [[ -r "${toString config.zsh.nomad_token_path}" ]]; then
             export \
-              NOMAD_TOKEN="$(cat ${config.zsh.nomad_token_path})"
+              NOMAD_TOKEN="$(cat ${toString config.zsh.nomad_token_path})"
           fi
 
           autoload -Uz edit-command-line zmv
@@ -201,7 +201,7 @@
             else "echo 'Unsupported system -> not switching'";
           nurstCmd =
             if pkgs.stdenv.hostPlatform.isDarwin
-            then "sudo darwin-rebuild test ${flakepart}"
+            then "darwin-rebuild build ${flakepart}"
             else if pkgs.stdenv.hostPlatform.isLinux
             then "sudo nixos-rebuild test ${flakepart}"
             else "echo 'Unsupported system -> not testing'";

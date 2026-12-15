@@ -138,11 +138,11 @@
         {
           plugin = tmuxPlugins.mkTmuxPlugin {
             pluginName = "tmux.nvim";
-            version = "unstable-2025-07-02";
+            version = "unstable-2026-10-24";
             src = pkgs.fetchFromGitHub {
               owner = "aserowy";
               repo = "tmux.nvim";
-              rev = "HEAD";
+              rev = "5971292e1322c1ae1c305bd6df58e6d1bf7527bb";
               sha256 = "sha256-jXnVB1cd0QjcUHA61c8DFSll1sIaYFLRDAHONa9L9EE=";
             };
 

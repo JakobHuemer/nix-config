@@ -63,7 +63,7 @@ in {
 
     systemPackages = [
       # util
-      pkgs.codeberg-cli
+      pkgs.forgejo-cli
       pkgs.ffmpeg
       pkgs.gnupg
       pkgs.git
@@ -77,11 +77,11 @@ in {
       pkgs.tmuxifier
       pkgs.fh
       pkgs.openssl
-      pkgs.nixfmt-classic
+      pkgs.nixfmt
       pkgs.plantuml
       pkgs.tree-sitter
       pkgs.yarn
-      pkgs.yarn2nix
+      # pkgs.yarn2nix
       pkgs.meson
       pkgs.awscli2
       pkgs.oh-my-posh
@@ -96,7 +96,6 @@ in {
       # neovim reqs
       pkgs.luarocks
       pkgs.lua5_1
-      pkgs.julia-lts
       pkgs.wget
 
       pkgs.jdk21_headless
@@ -248,7 +247,7 @@ in {
 
     # disable nixvim for a temporal lua configuration
     # nixvim.enable = true;
-    programs.vesktop.nixcord.enable = true;
+    # programs.vesktop.nixcord.enable = true;
     # vscode.enable = true;
     programs.ghostty.enable = true;
     tmux.enable = true;
