@@ -68,9 +68,8 @@
 
         url = {
           "git@github.com".insteadOf = "gh";
-          "https://github.com/".insteadOf = "ghttp";
           "git@codeberg.org".insteadOf = "cb";
-          "https://codeberg.com/".insteadOf = "cbhttp";
+          "git@leogit.htl-leonding.ac.at".insteadOf = "leogit";
         };
 
         core = {
