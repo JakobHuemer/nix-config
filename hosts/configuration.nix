@@ -208,7 +208,6 @@
         file
         forgejo-cli
         gh
-        github-copilot-cli
         gnome-keyring
         gnupg
         graphite-cli

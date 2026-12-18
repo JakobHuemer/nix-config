@@ -64,16 +64,11 @@
               command = "editor.action.blockComment";
               when = "editorTextFocus && editorReadonly";
             }
-            {
-              key = "ctrl+shift+cm+o";
-              command = "github.copilot.toggleCopilot";
-            }
           ];
 
           extensions = with pkgs; [
             vscode-extensions.rust-lang.rust-analyzer
             vscode-extensions.enkia.tokyo-night
-            vscode-extensions.github.copilot
             vscode-extensions.vincaslt.highlight-matching-tag
             vscode-extensions.formulahendry.auto-rename-tag
             vscode-extensions.oderwat.indent-rainbow
@@ -93,9 +88,6 @@
             vscode-extensions.tamasfe.even-better-toml
             # vscode-extensions.equinusocio.vsc-material-theme-icons
             vscode-extensions.catppuccin.catppuccin-vsc-icons
-
-            vscode-extensions.github.copilot
-            vscode-extensions.github.copilot-chat
 
             vscode-extensions.ms-toolsai.jupyter
             vscode-extensions.ms-python.python
