@@ -9,10 +9,6 @@
   config,
   ...
 }: {
-  imports = [
-    inputs.hyprland.nixosModules.default
-  ];
-
   ollama.enable = true;
 
   boot.binfmt.emulatedSystems = ["aarch64-linux"];
