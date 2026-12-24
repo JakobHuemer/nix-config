@@ -15,7 +15,12 @@
         vt = "next";
 
         default_session = {
-          command = "${pkgs.tuigreet}/bin/tuigreet --time --remember-session";
+          # command = "${pkgs.tuigreet}/bin/tuigreet --time --remember-session";
+          command = "${pkgs.tuigreet}/bin/tuigreet --time --remember-session --sessions ${
+            pkgs.linkFarm "uwsm-sessions" {
+              "hyprland-uwsm.desktop" = "${config.programs.hyprland.package}/share/wayland-sessions/hyprland-uwsm.desktop";
+            }
+          }";
           user = "greeter";
         };
       };
