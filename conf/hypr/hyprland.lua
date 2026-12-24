@@ -94,7 +94,6 @@ hl.env("GTK_IM_MODULE", "simple")
 hl.on("hyprland.start", function()
     hl.exec_cmd("uwsm app -- waybar")
     hl.exec_cmd("uwsm app -- hyprlock")
-    hl.exec_cmd("uwsm app -- awww-daemon")
     hl.exec_cmd("dbus-update-activation-environment --systemd --all")
 end)
 
