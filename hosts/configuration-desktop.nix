@@ -232,6 +232,8 @@
         fastmail-desktop
         filezilla
         firefox
+        brave
+        brave-origin
         flatpak
         font-manager
         gparted
