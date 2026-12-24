@@ -29,7 +29,7 @@ in {
     enable = true;
     compressor = "lz4";
   };
-  boot.kernel.sysctl."vm.swappiness" = 100;
+  boot.kernel.sysctl."vm.swappiness" = 30;
 
   # default audio volume
   services.pipewire.wireplumber = {
