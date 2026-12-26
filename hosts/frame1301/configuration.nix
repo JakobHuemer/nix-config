@@ -13,6 +13,9 @@
   boot.kernelPackages = pkgs.linuxKernel.packages.linux_testing;
 
   services.fprintd.enable = true;
+  services.thermald = {
+    enable = true;
+  };
 
   fileSystems = {
     "/" = {options = ["compress=zstd"];};
